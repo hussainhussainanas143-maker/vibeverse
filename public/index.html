@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#100d20">
+  <meta name="description" content="VibeVerse — discover music, movies and little moments for your mood.">
+  <title>VibeVerse — Your Mood, Your Universe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="VibeVerse home"><span class="brand-mark">✦</span> vibe<span>verse</span></a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a class="active" href="#home">Home</a><a href="#discover">Discover</a><a href="#favorites">Favorites <span id="favorite-count" class="count">0</span></a>
+    </nav>
+    <button class="nav-cta" id="surprise-top">Surprise me <span>↗</span></button>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation">☰</button>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> YOUR PERSONAL MOOD COMPANION</div>
+        <h1>Your mood.<br><span>Your universe.</span></h1>
+        <p class="hero-description">A little music, a great movie, a fresh thought. Find the right vibe for wherever you are right now.</p>
+        <a class="primary-button" href="#mood-picker">Find my vibe <span>↓</span></a>
+        <div class="hero-note"><span class="sparkle">✧</span> No algorithms to figure out. Just good vibes.</div>
+      </div>
+      <div class="hero-art" aria-label="Abstract colorful glowing orb illustration">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="orb"><div class="orb-core"></div><span class="orb-star star-a">✦</span><span class="orb-star star-b">✧</span></div>
+        <div class="floating-chip chip-top">✦ &nbsp; made for your moment</div>
+        <div class="floating-chip chip-bottom"><span class="tiny-heart">♥</span> a universe of possibilities</div>
+      </div>
+    </section>
+
+    <section class="mood-section section" id="mood-picker">
+      <div class="section-heading">
+        <div><div class="eyebrow">LET'S START WITH YOU</div><h2>How are you <span>feeling?</span></h2></div>
+        <p>Pick the mood that feels closest.<br>We'll take it from there.</p>
+      </div>
+      <div class="mood-grid" id="mood-grid">
+        <div class="loading">Loading moods…</div>
+      </div>
+    </section>
+
+    <section class="results-section section hidden" id="discover">
+      <div class="results-heading">
+        <div><div class="eyebrow">YOUR PERSONAL VIBE</div><h2 id="results-title">A little something for you</h2><p id="results-subtitle"></p><small id="data-source-note" class="data-source-note"></small></div>
+        <button class="ghost-button" id="change-mood">↶ Change mood</button>
+      </div>
+      <div class="recommendation-grid">
+        <article class="recommendation-panel music-panel">
+          <div class="panel-title"><span class="panel-icon">♫</span><div><span class="panel-kicker">PRESS PLAY</span><h3>Music for your mood</h3></div></div>
+          <div id="music-list" class="item-list"></div>
+        </article>
+        <article class="recommendation-panel movie-panel">
+          <div class="panel-title"><span class="panel-icon">▣</span><div><span class="panel-kicker">MOVIE NIGHT?</span><h3>Watch something good</h3></div></div>
+          <div id="movie-list" class="item-list"></div>
+        </article>
+        <article class="recommendation-panel quote-panel">
+          <div class="panel-title"><span class="panel-icon">❝</span><div><span class="panel-kicker">A THOUGHT FOR YOU</span><h3>Words to keep</h3></div></div>
+          <div id="quote-content" class="quote-content"></div>
+          <button class="text-button" id="new-quote">Another thought ↗</button>
+        </article>
+        <article class="recommendation-panel activity-panel">
+          <div class="panel-title"><span class="panel-icon">✧</span><div><span class="panel-kicker">TRY THIS</span><h3>A tiny adventure</h3></div></div>
+          <div id="activity-content" class="activity-content"></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="surprise-section section">
+      <div class="surprise-card">
+        <div><div class="eyebrow">CAN'T DECIDE?</div><h2>Let the universe <span>choose.</span></h2><p>One click. One random little discovery. No overthinking required.</p></div>
+        <button class="surprise-button" id="surprise-button"><span>✦</span> Surprise me</button>
+        <div class="surprise-decoration">✧</div>
+      </div>
+    </section>
+
+    <section class="favorites-section section" id="favorites">
+      <div class="section-heading"><div><div class="eyebrow">YOUR LITTLE COLLECTION</div><h2>Saved <span>vibes.</span></h2></div><p>Keep the things you want to come back to.</p></div>
+      <div id="favorites-list" class="favorites-list"><p class="empty-state">Your favorites will appear here. Save a song or movie you love.</p></div>
+    </section>
+
+    <section class="about-section section">
+      <div class="about-inner"><span class="brand-mark">✦</span><div><h2>A universe that gets your vibe.</h2><p>VibeVerse is a mood-based entertainment discovery project built with HTML, CSS, JavaScript, Node.js and Express.</p></div></div>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">✦</span> vibe<span>verse</span></a><p>Made for every version of you. <span>✦</span></p><small class="provider-credit">Movie data and images: TMDB. Music catalogue: Apple iTunes Search.</small><span class="copyright">© 2025 VibeVerse</span></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>

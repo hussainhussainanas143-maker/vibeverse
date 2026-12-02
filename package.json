@@ -1,0 +1,27 @@
+{
+  "name": "vibeverse",
+  "version": "2.0.0",
+  "private": true,
+  "description": "A production-minded mood-based entertainment discovery application",
+  "main": "server.js",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test",
+    "check": "node --check server.js && node --check public/script.js && node --check routes/favoriteRoutes.js && node --check routes/moodRoutes.js && node --check routes/recommendationRoutes.js && node --check services/database.js && node --check services/data.js && node --check tests/api.test.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.8.1",
+    "compression": "^1.7.4",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "morgan": "^1.10.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "supertest": "^7.0.0"
+  }
+}

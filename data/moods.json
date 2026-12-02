@@ -1,0 +1,44 @@
+[
+  {
+    "id": "happy",
+    "name": "Happy",
+    "emoji": "😊",
+    "tagline": "Keep that sunshine going",
+    "color": "#f6b84b"
+  },
+  {
+    "id": "sad",
+    "name": "Sad",
+    "emoji": "🌧️",
+    "tagline": "A little comfort goes a long way",
+    "color": "#7c9ce8"
+  },
+  {
+    "id": "bored",
+    "name": "Bored",
+    "emoji": "🥱",
+    "tagline": "Let's find something fun",
+    "color": "#a78bfa"
+  },
+  {
+    "id": "angry",
+    "name": "Angry",
+    "emoji": "🔥",
+    "tagline": "Pause, breathe and reset",
+    "color": "#f07878"
+  },
+  {
+    "id": "romantic",
+    "name": "Romantic",
+    "emoji": "💗",
+    "tagline": "A little love in the air",
+    "color": "#f08bb8"
+  },
+  {
+    "id": "energetic",
+    "name": "Energetic",
+    "emoji": "⚡",
+    "tagline": "Turn that energy up",
+    "color": "#70d6b0"
+  }
+]

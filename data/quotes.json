@@ -1,0 +1,55 @@
+[
+  {
+    "id": "q1",
+    "text": "Happiness often sneaks in through a door you didn't know you left open.",
+    "author": "John Barrymore",
+    "moods": [
+      "happy",
+      "sad"
+    ]
+  },
+  {
+    "id": "q2",
+    "text": "You are allowed to be both a masterpiece and a work in progress.",
+    "author": "Sophia Bush",
+    "moods": [
+      "sad",
+      "angry"
+    ]
+  },
+  {
+    "id": "q3",
+    "text": "The secret of getting ahead is getting started.",
+    "author": "Mark Twain",
+    "moods": [
+      "bored",
+      "energetic"
+    ]
+  },
+  {
+    "id": "q4",
+    "text": "Where there is love there is life.",
+    "author": "Mahatma Gandhi",
+    "moods": [
+      "romantic",
+      "happy"
+    ]
+  },
+  {
+    "id": "q5",
+    "text": "Nothing can dim the light that shines from within.",
+    "author": "Maya Angelou",
+    "moods": [
+      "sad",
+      "energetic"
+    ]
+  },
+  {
+    "id": "q6",
+    "text": "For every minute you remain angry, you give up sixty seconds of peace of mind.",
+    "author": "Ralph Waldo Emerson",
+    "moods": [
+      "angry"
+    ]
+  }
+]
